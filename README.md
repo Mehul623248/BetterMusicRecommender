@@ -1,4 +1,6 @@
-How the Music Recommender works (may add GUI later)
+How the Music Recommender works (https://bettermusicrecommender.onrender.com/)
+
+Warning: some songs may not be in last.fm's api
 
 1. First get a playlist of 15 songs max
 2. Then using last.fm api, get all tags for each song.
