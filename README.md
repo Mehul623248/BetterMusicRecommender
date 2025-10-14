@@ -1,5 +1,6 @@
-How the Music Recommender works (https://bettermusicrecommender.onrender.com/)
+(https://bettermusicrecommender.onrender.com/)
 
+How the Music Recommender works
 Warning: some songs may not be in last.fm's api
 
 1. First get a playlist of 15 songs max
@@ -14,4 +15,5 @@ Warning: some songs may not be in last.fm's api
 ![image](https://github.com/user-attachments/assets/5716cdba-d0d0-4075-8430-10f826ad6a5f)
 ![image](https://github.com/user-attachments/assets/b985e8d6-1522-4ae4-a913-73f7d22a5768)
 ![image](https://github.com/user-attachments/assets/5effe99f-a041-447d-878d-834b0bf9850e)
+
 
