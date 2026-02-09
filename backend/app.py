@@ -2,9 +2,12 @@ from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 from pymongo.mongo_client import MongoClient
 from pymongo.server_api import ServerApi
+from dotenv import load_dotenv
 import cmath
-from . import rec
+import rec
 import os
+
+load_dotenv()  # load API_key etc. from backend/.env when running locally
 
 # uri = (URI) #need to make new cluster
 
